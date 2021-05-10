@@ -1,3 +1,5 @@
+# Structure du Projet
+
 Le projet se présente sous la forme de 3 petits projets:
 * leo_bot: le bot discord
 * leo_shared: la librairie qui est partagé entre les deux projets
