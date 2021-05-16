@@ -1,1 +1,1 @@
-Pour faire remonter un bug ou une suggestion, il suffit de se rendre dans l'onglet [Issues](https://github.com/Aursen/esilv_bot/issues) et cliquer sur _New Issue_
+Pour faire remonter un bug ou une suggestion, il suffit de se rendre dans l'onglet [Issues](https://github.com/Aursen/esilv_bot/issues) et cliquer sur _New Issue_. Vous pouvez donc choisir entre signaler un bug ou proposer une suggestion.
